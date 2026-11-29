@@ -278,7 +278,6 @@
     }
 
     // Natychmiastowe optymalizacje
-    setupPreconnect();
     setupCacheCleanup();
 
     // Po pełnym załadowaniu
