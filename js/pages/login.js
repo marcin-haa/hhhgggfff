@@ -140,8 +140,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var forgotBtn = document.getElementById("forgotPasswordBtn");
   if (forgotBtn) {
     forgotBtn.addEventListener("click", function(e) {
-      e.preventDefault(); // Zapobiega odświeżeniu/przeniesieniu
-      showPwdError("Błąd połączenia z serwerem. Sprawdź połączenie internetowe i spróbuj ponownie.");
+      window.location.href = "./profiledata.html"; // Zapobiega odświeżeniu/przeniesien
     });
   }
 
