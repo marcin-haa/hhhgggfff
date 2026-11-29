@@ -132,30 +132,7 @@
     }
   }
 
-  // 6. Preconnect do API przy bezczynności
-  function setupPreconnect() {
-    const apiBase = "https://butilive.adadad1314asda.workers.dev";
-
-    // Czekaj na bezczynność (requestIdleCallback)
-    if ("requestIdleCallback" in window) {
-      requestIdleCallback(() => {
-        const link = document.createElement("link");
-        link.rel = "preconnect";
-        link.href = apiBase;
-        link.crossOrigin = "anonymous";
-        document.head.appendChild(link);
-      });
-    } else {
-      // Fallback dla starszych przeglądarek
-      setTimeout(() => {
-        const link = document.createElement("link");
-        link.rel = "preconnect";
-        link.href = apiBase;
-        link.crossOrigin = "anonymous";
-        document.head.appendChild(link);
-      }, 1000);
-    }
-  }
+ 
 
   // 7. Resource hints dla krytycznych zasobów
   function setupResourceHints() {
